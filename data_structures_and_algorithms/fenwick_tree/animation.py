@@ -1,10 +1,10 @@
 from manim import *
+
 from constants import *
-from props import HintBox
+from props import CodeBlock, HintBox
 
 from ArrayGroup import ArrayGroup
-from BinaryByte import BinaryByte
-from CodeBlock import CodeBlock
+from binary_byte import BinaryByte
 from FenwickTree import FenwickTree
 from SkewedBellCurve import SkewedBellCurve
 
